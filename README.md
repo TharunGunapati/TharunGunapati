@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20work-2EA44F?style=for-the-badge" alt="Open to work">
   <a href="https://www.linkedin.com/in/tharun-kumar-gunapati-bb6846184/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:gunapatitharun123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:gunapatitharun263@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 I work where web, data and AI agents meet. I care about the unglamorous parts that make systems trustworthy: authoritative servers, enforced invariants, transactional data loads, tests, and a human in the loop wherever it matters.
@@ -66,4 +66,4 @@ Making AI agents reliable enough to trust with real work, and building real-time
   <img src="https://streak-stats.demolab.com/?user=TharunGunapati&theme=tokyonight&hide_border=true" alt="GitHub streak stats for TharunGunapati" />
 </p>
 
-<p align="center"><b>Hiring for web, AI or data engineering? Let's talk: <a href="mailto:gunapatitharun123@gmail.com">gunapatitharun123@gmail.com</a> · <a href="https://www.linkedin.com/in/tharun-kumar-gunapati-bb6846184/">LinkedIn</a></b></p>
+<p align="center"><b>Hiring for web, AI or data engineering? Let's talk: <a href="mailto:gunapatitharun263@gmail.com">gunapatitharun263@gmail.com</a> · <a href="https://www.linkedin.com/in/tharun-kumar-gunapati-bb6846184/">LinkedIn</a></b></p>
