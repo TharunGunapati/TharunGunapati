@@ -1,9 +1,9 @@
 <h1 align="center">Tharun Kumar Gunapati</h1>
 
-<h3 align="center">Web Developer · AI Enthusiast · Data Analysis with Python</h3>
+<h3 align="center">Full-stack engineer · AI agents · Data pipelines</h3>
 
 <p align="center">
-  I build web apps, real-time browser games and AI-powered tools, and I learn fast by shipping working prototypes.
+  <b>I build software that AI can't quietly break, and products people actually use.</b>
 </p>
 
 <p align="center">
@@ -12,75 +12,53 @@
   <a href="mailto:gunapatitharun123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
-
-## 💼 What I'm looking for
-
-I'm **open to opportunities** in:
-
-- **Web development** (front-end or full-stack JavaScript)
-- **AI-powered product development** (building apps and tools on top of AI models)
-- **Data analysis** with Python
-
-📫 The quickest way to reach me is **[gunapatitharun123@gmail.com](mailto:gunapatitharun123@gmail.com)** or **[LinkedIn](https://www.linkedin.com/in/tharun-kumar-gunapati-bb6846184/)**.
+I work where web, data and AI agents meet. I care about the unglamorous parts that make systems trustworthy: authoritative servers, enforced invariants, transactional data loads, tests, and a human in the loop wherever it matters.
 
 ---
 
-## ⚡ What I bring
+### Selected work
 
-- **I ship working software.** I take an idea from blank page to a deployed, tested app: code, version control on GitHub, and free cloud hosting.
-- **I work effectively with AI.** I use AI tools to design, build and debug faster, and I experiment with AI agents that complete multi-step tasks.
-- **I have a solid web foundation.** HTML, CSS, JavaScript, Node.js/Express, React and Angular, plus responsive, mobile-first interfaces.
-- **I work with data.** I clean, analyse and visualise real datasets in Python.
-- **I'm curious and keep learning.** New tools don't scare me; I learn by building with them.
+**🐕 [Leash](https://github.com/TharunGunapati/leash): guardrails for AI coding agents** · Python<br>
+AI agents fix the bug you asked about, then quietly edit your schema too. Leash scopes an agent to the files you allow, diffs what it actually changed through git, flags everything outside scope and reverts it in one command. Works with Claude Code, Cursor, Copilot, Aider, Codex or any script. Zero dependencies, CI-friendly exit codes and JSON output.
 
----
+**🎬 [Social Video Agent](https://github.com/TharunGunapati/social-video-agent-by-Thor): an AI marketing pipeline with safety built into the database** · TypeScript, Python<br>
+Turns product features into YouTube Shorts: Claude writes the script (Gemini fallback), FFmpeg renders 1080×1920 video in GitHub Actions, and a Next.js + Supabase dashboard runs approvals. An approval binds to one immutable version, the database refuses to publish anything else even with a service-role key, unsupported claims in scripts are blocked, and retries are idempotent.
 
-## 🚀 Featured work
+**⚡ [Greener Hours](https://github.com/TharunGunapati/greener-hours): when is Britain's electricity cleanest?** · Python, DuckDB<br>
+A CLI and an hourly-updated live page that find the lowest-carbon window to charge a car or run appliances, across all 14 GB regions. Built as a bronze/silver/gold pipeline: raw API responses kept untouched, typed tables in DuckDB, and quality checks that roll back the whole load if any one fails. It also scores its own forecast accuracy.
 
-### 🏁 Lap Dash: online multiplayer racing game *(in progress)*
-A top-down racing game that 2–4 friends can play on their phones from different locations.
-- **Stack:** Node.js, Express, Socket.IO, HTML5 Canvas, JavaScript
-- **Highlights:** touch controls designed for phones; one rules file shared by browser and server so the server can validate moves; checkpoint-based lap rules that block shortcuts; automated tests; deployed on a free cloud tier with auto-deploy from GitHub
+**🏁 [Lap Dash](https://github.com/TharunGunapati/lap-dash): real-time racing for phones** · Node.js, Socket.IO, Canvas<br>
+A top-down racer for up to four friends in the browser. Physics and lap rules live in one module shared by client and server so the server can stay authoritative; checkpoint logic blocks shortcuts, and the track, physics and lap rules are covered by tests. Online rooms are in progress.
 
-### 🤖 Social video agent *(in progress)*
-An experiment in using AI agents to help create social media video content.
-- **Focus:** AI agents, prompt design, automating a multi-step creative workflow
-
-### 📊 Data analysis with Python
-- [Netflix data analysis](https://github.com/TharunGunapati/Data_anaysis_with-netflixDATA): exploring and drawing insights from a real-world dataset
-- [Data visualisation with subplots](https://github.com/TharunGunapati/datascience-data_visualization_with_subplots) · [2-D plots](https://github.com/TharunGunapati/datascience-data_visualization_with_2-D_Plots) · [Basic data analysis](https://github.com/TharunGunapati/Basic_Data-Analysis-Using-Python) · [Healthy sleep](https://github.com/TharunGunapati/Healthy_sleep)
-
-### 🌐 Web projects
-- [Kids learning website (ages 0–5)](https://github.com/TharunGunapati/KidsWebsite-0-5Y-)
-- [Job search front-end](https://github.com/TharunGunapati/Job-Searching-Front-end-Website)
-- [Blood donation website](https://github.com/TharunGunapati/Blooddonation-web)
-- JavaScript components: [character counter](https://github.com/TharunGunapati/Character-Counter) · [digital clock](https://github.com/TharunGunapati/Digi-Clock_updated) · [scientific calculator](https://github.com/TharunGunapati/scientific_calci-) · [button ripple effect](https://github.com/TharunGunapati/Button_ripple_effect)
+**🌍 [Where AI Goes Next](https://tharungunapati.github.io/where-ai-goes-next/): a 3D scrolling explainer** · three.js<br>
+A single-file site where a particle system morphs from a sphere into data centres, a robot, water and a galaxy as you scroll through AI's energy, water and job impact. Every figure links to its source, and motion respects reduced-motion settings.
 
 ---
 
-## 🧰 Skills
+### How I work
 
-| Area | Tools |
-| --- | --- |
-| **Front-end** | HTML5, CSS3, JavaScript, React, Angular, Bootstrap, responsive and mobile-first design |
-| **Back-end** | Node.js, Express, Socket.IO (real-time), PHP |
-| **AI** | LLMs, AI agents, prompt engineering, AI-assisted development |
-| **Data** | Python, data analysis, data visualisation |
-| **Languages** | JavaScript, Python, Java, C, C++ |
-| **Workflow** | Git, GitHub, Linux, automated testing, cloud deployment |
+- **Ship, then harden.** Blank page to deployed app, followed by the tests and constraints that keep it standing.
+- **Make the safe path the only path.** Enforce rules in the server or database, not in hopeful UI code.
+- **Use AI as a power tool, not a pilot.** I build with agents daily, and I build the tooling that keeps them in bounds.
+- **Show the evidence.** Real output in READMEs, sourced numbers, honest caveats.
+
+### Stack
+
+| | |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python, Java, C/C++ |
+| **Web** | React, Next.js, Angular, Node.js, Express, Socket.IO, HTML5 Canvas, three.js |
+| **Data** | Python, pandas, DuckDB, data pipelines and visualisation |
+| **AI** | LLM APIs (Claude, Gemini), agent workflows, prompt design, evaluation and guardrails |
+| **Infra** | Git, GitHub Actions, Supabase, Vercel, Render, Linux, automated testing |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express,react,angular,bootstrap,py,java,c,cpp,php,linux,git,github&perline=8" alt="JavaScript, HTML, CSS, Node.js, Express, React, Angular, Bootstrap, Python, Java, C, C++, PHP, Linux, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,angular,nodejs,express,threejs,supabase,vercel,githubactions,linux,git,java,cpp&perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Angular, Node.js, Express, three.js, Supabase, Vercel, GitHub Actions, Linux, Git, Java, C++" />
 </p>
 
----
+### Now
 
-## 🌱 Currently learning
-
-- Building reliable **AI agents** and AI-powered web apps
-- **Real-time multiplayer** systems with WebSockets
-- Deployment and good engineering practice: testing, CI/CD, clean project structure
+Making AI agents reliable enough to trust with real work, and building real-time multiplayer systems over WebSockets.
 
 ---
 
@@ -88,4 +66,4 @@ An experiment in using AI agents to help create social media video content.
   <img src="https://streak-stats.demolab.com/?user=TharunGunapati&theme=tokyonight&hide_border=true" alt="GitHub streak stats for TharunGunapati" />
 </p>
 
-<p align="center"><b>Hiring for web, AI or data roles? Let's talk: <a href="mailto:gunapatitharun123@gmail.com">gunapatitharun123@gmail.com</a></b></p>
+<p align="center"><b>Hiring for web, AI or data engineering? Let's talk: <a href="mailto:gunapatitharun123@gmail.com">gunapatitharun123@gmail.com</a> · <a href="https://www.linkedin.com/in/tharun-kumar-gunapati-bb6846184/">LinkedIn</a></b></p>
