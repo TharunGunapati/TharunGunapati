@@ -14,20 +14,32 @@
 
 I work where web, data and AI agents meet. I care about the unglamorous parts that make systems trustworthy: authoritative servers, enforced invariants, transactional data loads, tests, and a human in the loop wherever it matters.
 
+<p align="center">
+  <b>Try them live:</b>
+  <a href="https://tharungunapati.github.io/phantom-deps/">Phantom Deps</a> ·
+  <a href="https://tharungunapati.github.io/greener-hours/">Greener Hours</a> ·
+  <a href="https://tharungunapati.github.io/where-ai-goes-next/">Where AI Goes Next</a>
+</p>
+
 ---
 
 ### Selected work
 
 **🐕 [Leash](https://github.com/TharunGunapati/leash): guardrails for AI coding agents** · Python<br>
-AI agents fix the bug you asked about, then quietly edit your schema too. Leash scopes an agent to the files you allow, diffs what it actually changed through git, flags everything outside scope and reverts it in one command. Works with Claude Code, Cursor, Copilot, Aider, Codex or any script. Zero dependencies, CI-friendly exit codes and JSON output.
+AI agents fix the bug you asked about, then quietly edit your schema too. Leash scopes an agent to the files you allow, diffs what it actually changed through git, flags everything outside scope and reverts it in one command. Works with Claude Code, Cursor, Copilot, Aider, Codex or any script. Zero dependencies, CI-friendly exit codes and JSON output. 25 tests, run on every push across Linux, macOS and Windows with three Python versions.
 
 <a href="https://github.com/TharunGunapati/leash"><img src="https://raw.githubusercontent.com/TharunGunapati/leash/main/assets/demo.gif" width="620" alt="Leash catching an AI agent that edited files outside its task, then undoing them"></a>
+
+**👻 [Phantom Deps](https://tharungunapati.github.io/phantom-deps/): catch the packages your AI made up** · JavaScript<br>
+AI coding assistants recommend packages that don't exist, and attackers register those names to spread malware ("slopsquatting"). In one study, 19.7% of 2.23 million AI-recommended packages were made up. Paste AI-written code and Phantom Deps checks every dependency live against PyPI and npm: names that don't exist, look-alikes of the 5,000 most-downloaded packages, brand-new packages with no history, and names npm has put on hold. Runs entirely in the browser, with 10 tests. [Live demo](https://tharungunapati.github.io/phantom-deps/) · [Code](https://github.com/TharunGunapati/phantom-deps)
+
+<a href="https://tharungunapati.github.io/phantom-deps/"><img src="https://raw.githubusercontent.com/TharunGunapati/phantom-deps/main/assets/results.png" width="620" alt="Phantom Deps flagging two made-up npm packages and a name npm has put on hold"></a>
 
 **🎬 [Social Video Agent](https://github.com/TharunGunapati/social-video-agent-by-Thor): an AI marketing pipeline with safety built into the database** · TypeScript, Python<br>
 Turns product features into YouTube Shorts: Claude writes the script (Gemini fallback), FFmpeg renders 1080×1920 video in GitHub Actions, and a Next.js + Supabase dashboard runs approvals. An approval binds to one immutable version, the database refuses to publish anything else even with a service-role key, unsupported claims in scripts are blocked, and retries are idempotent.
 
 **⚡ [Greener Hours](https://github.com/TharunGunapati/greener-hours): when is Britain's electricity cleanest?** · Python, DuckDB<br>
-A CLI and an hourly-updated live page that find the lowest-carbon window to charge a car or run appliances, across all 14 GB regions. Built as a bronze/silver/gold pipeline: raw API responses kept untouched, typed tables in DuckDB, and quality checks that roll back the whole load if any one fails. It also scores its own forecast accuracy.
+A CLI and an [hourly-updated live page](https://tharungunapati.github.io/greener-hours/) that find the lowest-carbon window to charge a car or run appliances, across all 14 GB regions. Built as a bronze/silver/gold pipeline: raw API responses kept untouched, typed tables in DuckDB, and quality checks that roll back the whole load if any one fails. It also scores its own forecast accuracy.
 
 **🏁 [Lap Dash](https://github.com/TharunGunapati/lap-dash): real-time racing for phones** · Node.js, Socket.IO, Canvas<br>
 A top-down racer for up to four friends in the browser. Physics and lap rules live in one module shared by client and server so the server can stay authoritative; checkpoint logic blocks shortcuts, and the track, physics and lap rules are covered by tests. Online rooms are in progress.
@@ -60,7 +72,7 @@ A single-file site where a particle system morphs from a sphere into data centre
 
 ### Now
 
-Making AI agents reliable enough to trust with real work, and building real-time multiplayer systems over WebSockets.
+Making AI agents reliable enough to trust with real work: keeping them inside the files they're allowed to touch (Leash) and catching the packages they invent (Phantom Deps). Also building real-time multiplayer systems over WebSockets.
 
 ---
 
