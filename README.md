@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20work-2EA44F?style=for-the-badge" alt="Open to work">
-  <a href="https://www.linkedin.com/in/tharun-kumar-gunapati-bb6846184/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/tharunkumar-gunapati/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gunapatitharun263@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -20,6 +20,8 @@ I work where web, data and AI agents meet. I care about the unglamorous parts th
 
 **🐕 [Leash](https://github.com/TharunGunapati/leash): guardrails for AI coding agents** · Python<br>
 AI agents fix the bug you asked about, then quietly edit your schema too. Leash scopes an agent to the files you allow, diffs what it actually changed through git, flags everything outside scope and reverts it in one command. Works with Claude Code, Cursor, Copilot, Aider, Codex or any script. Zero dependencies, CI-friendly exit codes and JSON output.
+
+<a href="https://github.com/TharunGunapati/leash"><img src="https://raw.githubusercontent.com/TharunGunapati/leash/main/assets/demo.gif" width="620" alt="Leash catching an AI agent that edited files outside its task, then undoing them"></a>
 
 **🎬 [Social Video Agent](https://github.com/TharunGunapati/social-video-agent-by-Thor): an AI marketing pipeline with safety built into the database** · TypeScript, Python<br>
 Turns product features into YouTube Shorts: Claude writes the script (Gemini fallback), FFmpeg renders 1080×1920 video in GitHub Actions, and a Next.js + Supabase dashboard runs approvals. An approval binds to one immutable version, the database refuses to publish anything else even with a service-role key, unsupported claims in scripts are blocked, and retries are idempotent.
@@ -66,4 +68,4 @@ Making AI agents reliable enough to trust with real work, and building real-time
   <img src="https://streak-stats.demolab.com/?user=TharunGunapati&theme=tokyonight&hide_border=true" alt="GitHub streak stats for TharunGunapati" />
 </p>
 
-<p align="center"><b>Hiring for web, AI or data engineering? Let's talk: <a href="mailto:gunapatitharun263@gmail.com">gunapatitharun263@gmail.com</a> · <a href="https://www.linkedin.com/in/tharun-kumar-gunapati-bb6846184/">LinkedIn</a></b></p>
+<p align="center"><b>Hiring for web, AI or data engineering? Let's talk: <a href="mailto:gunapatitharun263@gmail.com">gunapatitharun263@gmail.com</a> · <a href="https://www.linkedin.com/in/tharunkumar-gunapati/">LinkedIn</a></b></p>
